@@ -1,0 +1,111 @@
+.background{
+    background-color: aqua;
+    height:400px;
+    width:100%;
+}
+.alt_plastic{
+    background-color: grey;
+    height:200px;
+    width:100%;
+    display:flex;
+    border-radius:10px;
+}
+.reduce_carbon{
+    background-color: grey;
+    height:200px;
+    width:100%;
+    display:flex;
+}
+.donate_div{
+    background-color: grey;
+    height:200px;
+    width:100%;
+    display:flex;
+    border-radius:10px;
+}
+.break{
+    height:50px;
+}
+.image{
+    display:block;
+    height:100%;
+    width:100%;
+}
+.size{
+    height:200px;
+    width:75%;
+    position: relative;
+    isolation: isolate; 
+    display:flex;
+    align-items: center;
+    justify-content:center;
+    border-bottom-right-radius:10px;
+}
+.size ::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:-1;
+    background-image: url("https://www.sciencenews.org/wp-content/uploads/sites/2/2021/01/013021_plastics_feat.jpg?w=1440&h=810&crop=1");
+    background-size: cover;
+    opacity:0.4;
+    border-radius:10px;
+}
+.carbon{
+    height:200px;
+    width:75%;
+    position: relative;
+    isolation: isolate; 
+    display:flex;
+    align-items: center;
+    justify-content:center;
+    border-bottom-right-radius:10px;
+}
+.carbon ::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:-1;
+    background-image: url("https://www.constellationenergy.com/content/dam/constellationenergy/images/work/work-open-graph-images/nuclear-og.jpg");
+    background-size: cover;
+    opacity:0.4;
+    border-radius:10px;
+}
+.donate{
+    height:200px;
+    width:75%;
+    position: relative;
+    isolation: isolate; 
+    display:flex;
+    align-items: center;
+    justify-content:center;
+    border-top-right-radius:10px;
+}
+.donate ::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:-1;
+    background-image: url("https://www.sciencenews.org/wp-content/uploads/sites/2/2021/01/013021_plastics_feat.jpg?w=1440&h=810&crop=1");
+    background-size: cover;
+    opacity:0.4;
+    border-top-right-radius:10px;
+}
+.bottle{
+    height:200px;
+    width:25%;
+    background-color: rgb(0, 0, 0);
+    border-radius:10px;
+}
+.nuclear{
+    height:200px;
+    width:25%;
+    background-color: rgb(0, 0, 0);
+    border-radius:10px;
+}
+.money{
+    height:200px;
+    width:25%;
+    background-color: rgb(0, 0, 0);
+    border-radius:10px;
+}
